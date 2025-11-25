@@ -1,0 +1,30 @@
+table {
+  width: 95%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+thead tr {
+  background-color: #d5c09b;
+  font-weight: bold;
+}
+
+
+td:nth-child(1),
+td:nth-child(2) {
+  background-color: #d5c09b;
+    font-weight: bold;
+}
+
+
+td,
+th {
+  border-bottom: 2px solid #654637;
+  padding: 6px 10px;
+}
+
+td,
+th {
+  border-left: none;
+  border-right: none;
+}
